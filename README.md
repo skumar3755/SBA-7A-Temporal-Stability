@@ -49,7 +49,7 @@ The notebooks belong in the repository's `code/` directory. Their relative file 
 SBA-7A-Temporal-Stability/
 ├── README.md
 ├── requirements.txt
-├── code/
+├── notebooks/
 │   ├── 01_data_preparation_eda.ipynb
 │   ├── 02_rq1_logistic_regression.ipynb
 │   ├── 03_rq2_temporal_stability.ipynb
