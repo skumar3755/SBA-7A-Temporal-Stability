@@ -40,3 +40,14 @@ dist/
 *.tmp
 *.log
 ~$*
+
+# SBA 7(a) research datasets
+data/raw/
+data/processed/
+
+# Generated analytical outputs
+outputs/
+
+# Local notebook and Python artifacts
+*.parquet
+*.feather
