@@ -56,7 +56,7 @@ SBA-7A-Temporal-Stability/
 │   └── 04_rq3_rq4_model_performance.ipynb
 ├── data/
 │   ├── raw/
-│   │   └── FOIA_7a_FY2020_Present_asof_260930.csv  # local source file
+│   │   └── FOIA_7a_FY2020_Present_asof_260930.csv
 │   └── processed/
 │       ├── sba_7a_y36_modeling.csv
 │       └── sba_7a_y36_term_sensitivity.csv
