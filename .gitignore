@@ -42,12 +42,12 @@ dist/
 ~$*
 
 # SBA 7(a) research datasets
+# Raw data excluded because it exceeds normal GitHub file size limits
 data/raw/
-data/processed/
 
 # Generated analytical outputs
-outputs/
 
-# Local notebook and Python artifacts
-*.parquet
-*.feather
+# Temporary files
+*.tmp
+*.log
+~$*
